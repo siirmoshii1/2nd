@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f9e9e8">
+
+    <title>Two years, my LOVE</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="story.js"></script>
+</head>
+<body>
+    <main>
+        <header>
+            <span>♡</span>  OUR Short Album
+        </header>
+
+        <article>
+            <section class="picture">
+                <figure>
+                    <img
+                        id="photo"
+                        src="photos/1.jpg"
+                        alt="Rose-colored hills at sunset"
+                    >
+                    <figcaption id="caption">With love, John Mark</figcaption>
+                </figure>
+            </section>
+
+            <section class="letter" aria-live="polite">
+                <small id="chapter">A LETTER FOR YOU</small>
+                <h1 id="title">Two years,<br><em>my love.</em></h1>
+
+                <p id="message">
+                    If I could sit beside you and turn through the pages of our
+                    last two years, this is what I’d want to tell you.
+                </p>
+
+                <blockquote id="verse" hidden></blockquote>
+
+                <button id="open">Open my letter ♡</button>
+
+                <div id="controls" hidden>
+                    <button id="back">Previous</button>
+                    <button id="play">Pause</button>
+                    <button id="next">Next</button>
+                </div>
+            </section>
+        </article>
+
+        <footer>
+            <span id="count">Made for you</span>
+            <button id="sound" hidden>Mute music</button>
+        </footer>
+    </main>
+
+    <dialog id="gift" aria-labelledby="giftTitle">
+        <div class="heart" aria-hidden="true">♥</div>
+        <small>JUST FOR YOU</small>
+        <h2 id="giftTitle">Still my favorite person.</h2>
+
+        <p>
+            If I could choose a seat anywhere tonight, I’d choose the one
+            beside you to talk to you endlessly love ko. Happy second anniversary, love ko.
+        </p>
+
+        <p><em>Yours, John Mark</em></p>
+        <button id="again">Read again</button>
+    </dialog>
+    <audio id="backgroundMusic" src="music.mp3" preload="none" loop></audio>
+</body>
+</html>

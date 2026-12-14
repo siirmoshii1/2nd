@@ -1,0 +1,34 @@
+*{box-sizing:border-box}body{margin:0;color:#492936;background:radial-gradient(ellipse at 80% 18%,#fff8f4,transparent 55%),#f9e9e8;font:1rem/1.55 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:30px clamp(20px,5vw,64px)}header,footer{display:flex;align-items:center;gap:12px;border-bottom:1px solid #dcbfc1;padding-bottom:16px}header,small{font-size:.8rem;font-weight:650;letter-spacing:.15em;color:#804559}header span{font:2rem Georgia}article{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:8%;min-height:72vh;padding:40px 0}figure{position:relative;margin:0;background:#fffaf4;padding:12px;box-shadow:0 9px 28px #64314028;transform:rotate(-3deg)}figure:before{content:"";position:absolute;top:-9px;left:36%;width:28%;height:27px;background:#debba897;transform:rotate(4deg)}img{display:block;width:100%;aspect-ratio:1.24;object-fit:cover}figcaption{font:italic 1.2rem Georgia;text-align:center;padding:14px 0 4px}h1{font:normal clamp(2.65rem,6vw,5rem)/1 Georgia,serif;letter-spacing:-.05em;margin:18px 0}em{color:#99485e}p{max-width:36ch}blockquote{margin:18px 0;padding-left:14px;border-left:2px solid #c5929b;font:italic 1.12rem/1.5 Georgia}cite{display:block;font:normal .82rem system-ui;color:#744557;margin-top:6px}button{font:inherit;border:1px solid #ca9fa8;background:#fff7f4;color:#6f374a;border-radius:24px;min-height:44px;padding:8px 16px;cursor:pointer}#open,#next{background:#85465b;border-color:#85465b;color:white}button:disabled{opacity:.45}footer{border:0;border-top:1px solid #dcbfc1;padding:14px 0;justify-content:space-between;font:italic 1rem Georgia}#sound{font: .9rem system-ui}button:focus-visible{outline:3px solid #613144;outline-offset:3px}[hidden]{display:none!important}@media(max-width:660px){main{padding:16px 24px}article{display:block;padding:30px 0 20px;min-height:0}figure{max-width:345px;margin:0 auto 30px}img{aspect-ratio:1.8}h1{margin:10px 0}p{margin:12px 0 18px}.letter{max-width:440px;margin:auto}}@media(prefers-reduced-motion:no-preference){.fade{animation:appear .7s ease}@keyframes appear{from{opacity:.25}to{opacity:1}}}
+dialog{width:min(88vw,380px);box-sizing:border-box;text-align:center;border:1px solid #d4a6b0;background:#fff6f2;color:#492936;border-radius:20px;padding:28px}dialog::backdrop{background:#431c2a99}dialog h2{font:2.5rem/1 Georgia;margin:16px 0}.heart{color:#b45273;font-size:3rem}#controls{display:flex;flex-wrap:wrap;gap:6px}#controls[hidden]{display:none}@media(prefers-reduced-motion:no-preference){dialog[open]{animation:unfold .55s ease-out}dialog[open] .heart{animation:bloom .9s ease-out}@keyframes unfold{from{opacity:0;transform:translateY(25px) scale(.93)}}@keyframes bloom{from{transform:scale(.3) rotate(-15deg)}65%{transform:scale(1.2)}}}
+.picture {
+    container-type: inline-size;
+    min-width: 0;
+}
+
+.picture figure {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.picture #photo {
+    display: block;
+    width: auto;
+    height: auto;
+    aspect-ratio: auto;
+    max-width: calc(100cqw - 24px);
+    max-height: calc((100cqw - 24px) / 1.24);
+    margin-inline: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 660px) {
+    .picture figure {
+        max-width: min(100%, 345px);
+    }
+
+    .picture #photo {
+        max-width: calc(min(100cqw, 345px) - 24px);
+        max-height: calc((min(100cqw, 345px) - 24px) / 1.8);
+    }
+}
